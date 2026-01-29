@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV - GV Hóa học Hoàng Thị Mỹ Hạnh</title>
+    <meta
+      name="description"
+      content="Portfolio cá nhân của cô giáo Hóa học Hoàng Thị Mỹ Hạnh - Trường THCS Trà An, Cần Thơ. Giới thiệu hành trình giảng dạy, thành tích và thông tin liên hệ."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+      :root {
+        --color-primary: #020617;
+        --color-primary-soft: #0b1220;
+        --color-accent: #22d3ee;
+        --color-accent-soft: #2dd4bf;
+        --color-warm: #fb923c;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        /* Nền sáng hơn, thiên về xanh ngọc tươi */
+        background:
+          radial-gradient(circle at 10% -10%, rgba(56, 189, 248, 0.75), transparent 55%),
+          radial-gradient(circle at 90% -10%, rgba(45, 212, 191, 0.7), transparent 55%),
+          radial-gradient(circle at 20% 120%, rgba(251, 146, 60, 0.35), transparent 55%),
+          radial-gradient(circle at 80% 130%, rgba(14, 116, 144, 0.8), #020617 70%);
+      }
+
+      /* Decorative chemistry-inspired shapes */
+      .chem-hex {
+        position: absolute;
+        width: 160px;
+        height: 160px;
+        background: radial-gradient(
+          circle at 30% 20%,
+          rgba(56, 189, 248, 0.6),
+          rgba(15, 23, 42, 0.05)
+        );
+        clip-path: polygon(
+          25% 3%,
+          75% 3%,
+          100% 50%,
+          75% 97%,
+          25% 97%,
+          0% 50%
+        );
+        opacity: 0.12;
+        filter: blur(0.5px);
+        pointer-events: none;
+      }
+
+      .chem-hex--lg {
+        width: 220px;
+        height: 220px;
+      }
+
+      .chem-orbit {
+        position: absolute;
+        width: 220px;
+        height: 220px;
+        border-radius: 999px;
+        border: 1px dashed rgba(148, 163, 184, 0.28);
+        pointer-events: none;
+      }
+
+      .chem-orbit::before,
+      .chem-orbit::after {
+        content: "";
+        position: absolute;
+        width: 12px;
+        height: 12px;
+        border-radius: 999px;
+        background: radial-gradient(circle at 30% 20%, #e0f2fe, #22d3ee);
+        box-shadow: 0 0 18px rgba(56, 189, 248, 0.8);
+      }
+
+      .chem-orbit::before {
+        top: -6px;
+        left: 35%;
+      }
+
+      .chem-orbit::after {
+        bottom: -6px;
+        right: 10%;
+      }
+
+      /* Floral background accents (hoa lá ẩn dưới nền) */
+      .floral-blob {
+        position: absolute;
+        width: 260px;
+        height: 260px;
+        pointer-events: none;
+        opacity: 0.22;
+        filter: blur(1px);
+        mix-blend-mode: screen;
+        background:
+          radial-gradient(circle at 20% 20%, rgba(190, 242, 100, 0.7), transparent 55%),
+          radial-gradient(circle at 75% 35%, rgba(45, 212, 191, 0.6), transparent 60%),
+          radial-gradient(circle at 40% 80%, rgba(244, 244, 245, 0.25), transparent 55%);
+        border-radius: 999px;
+      }
+
+      .floral-blob--soft {
+        width: 220px;
+        height: 220px;
+        opacity: 0.18;
+        background:
+          radial-gradient(circle at 15% 30%, rgba(45, 212, 191, 0.7), transparent 55%),
+          radial-gradient(circle at 70% 70%, rgba(59, 130, 246, 0.55), transparent 55%);
+      }
+
+      .floral-ribbon {
+        position: absolute;
+        width: 320px;
+        height: 120px;
+        pointer-events: none;
+        opacity: 0.26;
+        filter: blur(2px);
+        mix-blend-mode: screen;
+        background: radial-gradient(
+          ellipse at 10% 50%,
+          rgba(45, 212, 191, 0.7),
+          transparent 60%
+        );
+        transform: rotate(-18deg);
+      }
+
+      .timeline-dot {
+        box-shadow: 0 0 0 4px rgba(45, 212, 191, 0.25);
+      }
+
+      .card-glass {
+        background: linear-gradient(
+          135deg,
+          rgba(15, 23, 42, 0.9),
+          rgba(15, 23, 42, 0.7)
+        );
+        border: 1px solid rgba(148, 163, 184, 0.27);
+        box-shadow: 0 18px 45px rgba(15, 23, 42, 0.85);
+      }
+
+      .badge-soft {
+        border-radius: 999px;
+        background: radial-gradient(circle at top left, #5eead4, #38bdf8);
+        box-shadow: 0 0 35px rgba(45, 212, 191, 0.7);
+      }
+
+      .badge-soft--warm {
+        background: radial-gradient(circle at top left, #fed7aa, #fb923c);
+        box-shadow: 0 0 35px rgba(249, 115, 22, 0.6);
+      }
+
+      .section-label {
+        letter-spacing: 0.16em;
+      }
+
+      .section-title {
+        position: relative;
+      }
+
+      .section-title::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -0.6rem;
+        width: 72px;
+        height: 3px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #22d3ee, #38bdf8, #fb923c);
+      }
+
+      /* Simple fade-in animation */
+      [data-animate] {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      .fade-in-up {
+        animation: fadeInUp 0.7s ease-out forwards;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Smooth nav hover underline */
+      .nav-link {
+        position: relative;
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -0.35rem;
+        width: 0;
+        height: 2px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #22d3ee, #fb923c);
+        transition: width 0.25s ease-out;
+      }
+
+      .nav-link:hover::after {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950/80 text-slate-50 antialiased">
+    <div class="relative min-h-screen overflow-hidden">
+      <!-- Decorative background elements -->
+      <div class="chem-hex chem-hex--lg -top-24 -left-8 md:-left-16"></div>
+      <div class="chem-hex top-40 -right-16 md:-right-8"></div>
+      <div class="chem-hex bottom-0 left-1/2 translate-x-1/3"></div>
+
+      <div class="chem-orbit -top-20 right-10 md:right-32"></div>
+
+      <!-- Floral background accents -->
+      <div class="floral-blob -left-10 top-32 md:-left-6 md:top-40"></div>
+      <div class="floral-blob--soft right-[-40px] top-[55%] md:right-[-60px]"></div>
+      <div class="floral-ribbon left-[-60px] bottom-10 md:left-[-40px]"></div>
+
+      <!-- Navigation -->
+      <header class="fixed inset-x-0 top-0 z-30 border-b border-slate-800/60 bg-slate-950/75 backdrop-blur">
+        <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6 md:py-4">
+          <div class="flex items-center gap-3">
+            <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-300 via-emerald-300 to-sky-400 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-400/50">
+              H
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200">
+                GV Hóa học
+              </p>
+              <p class="text-sm font-medium text-slate-50 md:text-base">
+                Hoàng Thị Mỹ Hạnh
+              </p>
+            </div>
+          </div>
+          <nav class="hidden items-center gap-6 text-xs font-medium text-slate-100 md:flex md:text-sm">
+            <a href="#about" class="nav-link hover:text-cyan-200">Giới thiệu</a>
+            <a href="#timeline" class="nav-link hover:text-cyan-200">Hành trình</a>
+            <a href="#achievements" class="nav-link hover:text-cyan-200">Thành tích</a>
+            <a href="#contact" class="nav-link hover:text-cyan-200">Liên hệ</a>
+          </nav>
+          <a
+            href="#contact"
+            class="hidden rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-emerald-300 px-4 py-1.5 text-xs font-semibold text-slate-950 shadow-lg shadow-cyan-400/40 transition hover:brightness-110 md:inline-flex md:text-sm"
+          >
+            Kết nối hợp tác
+          </a>
+        </div>
+      </header>
+
+      <main class="relative">
+        <!-- Hero / About Section -->
+        <section id="about" class="pt-24 pb-16 md:pt-32 md:pb-24">
+          <div class="mx-auto flex max-w-6xl flex-col gap-12 px-4 md:flex-row md:items-center md:px-6">
+            <!-- Left column: Intro -->
+            <div class="relative z-10 md:w-3/5">
+              <div class="inline-flex items-center gap-2 rounded-full border border-cyan-300/60 bg-slate-900/70 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.22em] text-cyan-100 shadow-lg shadow-cyan-400/30 md:text-xs">
+                <span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>
+                Hóa học &amp; Sự sáng tạo trong giáo dục
+              </div>
+
+              <h1 class="mt-5 text-3xl font-semibold leading-tight text-slate-50 md:text-4xl lg:text-5xl">
+                Hoàng Thị Mỹ Hạnh
+              </h1>
+              <p class="mt-3 text-base font-medium text-cyan-100 md:text-lg">
+                Giáo viên Hóa học THCS · Trường THCS Trà An, Phường Thới An Đông, TP Cần Thơ
+              </p>
+
+              <div class="mt-6 space-y-4 text-sm leading-relaxed text-slate-100 md:text-base">
+                <p>
+                  Xin chào, tôi là <span class="font-semibold text-cyan-200">Hoàng Thị Mỹ Hạnh</span>,
+                  sinh năm 1993, hiện là giáo viên Hóa học tại Trường THCS Trà An. Với tôi, mỗi tiết Hóa học không chỉ là giờ học công thức mà là
+                  <span class="font-medium text-sky-200">một phòng thí nghiệm của những ước mơ và tư duy phản biện</span>, nơi các em học sinh được thử nghiệm, được đặt câu hỏi và tự tay khám phá thế giới vi mô đầy sắc màu.
+                </p>
+                <p>
+                  Xuất thân từ ngành <span class="font-medium text-sky-200">Cử nhân Sư phạm Hóa học – Đại học Cần Thơ (tốt nghiệp 2015)</span>,
+                  tôi luôn trăn trở làm sao để những phương trình khô khan trở nên gần gũi, sinh động và gắn với đời sống. Tôi tin rằng,
+                  một giờ Hóa học thành công không chỉ giúp học sinh nắm vững kiến thức, mà còn khơi lên
+                  <span class="font-medium text-emerald-200">tinh thần khám phá, tính kỷ luật trong tư duy và sự chủ động trong học tập</span>.
+                </p>
+                <p>
+                  Hành trình giảng dạy của tôi tại THCS Trà An là lời khẳng định cho tình yêu nghề và sự kiên trì đổi mới phương pháp: từ việc xây dựng bài giảng trực quan, tổ chức thí nghiệm an toàn – hấp dẫn, đến việc đồng hành cùng học sinh trong các sân chơi học thuật.
+                  Những ghi nhận như <span class="font-medium text-amber-200">Giải nhất Giáo viên chủ nhiệm giỏi cấp quận (2019)</span>,
+                  <span class="font-medium text-amber-200">Giải ba Giáo viên dạy giỏi cấp quận (2023)</span> và
+                  <span class="font-medium text-amber-200">Giải nhì Giáo viên dạy giỏi cấp thành phố (2025)</span>
+                  là động lực để tôi tiếp tục hoàn thiện mình, lan tỏa niềm say mê Hóa học đến nhiều thế hệ học sinh Cần Thơ.
+                </p>
+              </div>
+
+              <dl class="mt-6 grid grid-cols-1 gap-3 text-xs text-slate-200 sm:grid-cols-3 md:text-sm">
+                <div class="rounded-xl bg-slate-900/70 p-3 ring-1 ring-cyan-300/50">
+                  <dt class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">
+                    Chuyên môn
+                  </dt>
+                  <dd class="mt-1 font-medium text-slate-50">
+                    Giảng dạy Hóa 8–9, bồi dưỡng HSG, tổ chức thí nghiệm trực quan
+                  </dd>
+                </div>
+                <div class="rounded-xl bg-slate-900/70 p-3 ring-1 ring-sky-300/40">
+                  <dt class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">
+                    Phong cách dạy học
+                  </dt>
+                  <dd class="mt-1 font-medium text-slate-50">
+                    Lấy học sinh làm trung tâm, trực quan – trải nghiệm – phản biện
+                  </dd>
+                </div>
+                <div class="rounded-xl bg-slate-900/70 p-3 ring-1 ring-emerald-300/45">
+                  <dt class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">
+                    Giá trị hướng đến
+                  </dt>
+                  <dd class="mt-1 font-medium text-slate-50">
+                    Xây dựng thế hệ học sinh vững kiến thức, vững kỹ năng và giàu nhân ái
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="mt-7 flex flex-wrap items-center gap-3">
+                <a
+                  href="#timeline"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-emerald-300 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-400/60 transition hover:brightness-110"
+                >
+                  Xem hành trình nghề nghiệp
+                  <span class="text-base">→</span>
+                </a>
+                <a
+                  href="#contact"
+                  class="inline-flex items-center justify-center gap-2 rounded-full border border-slate-500/80 bg-slate-900/60 px-5 py-2.5 text-sm font-medium text-slate-50 transition hover:border-cyan-300/80 hover:text-cyan-100"
+                >
+                  Liên hệ trao đổi chuyên môn
+                </a>
+              </div>
+            </div>
+
+            <!-- Right column: Visual profile & quick facts -->
+            <div class="relative z-10 md:w-2/5">
+              <div class="card-glass relative overflow-hidden rounded-3xl p-6">
+                <div class="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-cyan-300/30 blur-3xl"></div>
+                <div class="pointer-events-none absolute -left-12 bottom-0 h-40 w-40 rounded-full bg-emerald-300/25 blur-3xl"></div>
+
+                <div class="flex flex-col items-center text-center">
+                  <div class="relative mb-5">
+                    <div class="h-28 w-28 rounded-3xl bg-gradient-to-br from-sky-300 via-cyan-200 to-emerald-200 p-[2px] shadow-xl shadow-sky-400/60">
+                      <div class="flex h-full w-full items-center justify-center rounded-[1.25rem] bg-slate-950/95">
+                        <span class="text-3xl font-semibold tracking-wide text-cyan-100">
+                          HH
+                        </span>
+                      </div>
+                    </div>
+                    <div class="absolute -right-1.5 bottom-1.5 rounded-full bg-slate-900/90 px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-200 ring-1 ring-emerald-300/70">
+                      Hóa học
+                    </div>
+                  </div>
+
+                  <p class="text-sm font-medium text-slate-100">
+                    "Biến mỗi tiết Hóa học thành một phản ứng của niềm vui khám phá và tư duy khoa học."
+                  </p>
+
+                  <dl class="mt-5 grid w-full grid-cols-1 gap-3 text-left text-xs text-slate-200 sm:grid-cols-2">
+                    <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/80">
+                      <dt class="text-[11px] font-medium uppercase tracking-[0.16em] text-slate-400">
+                        Năm sinh
+                      </dt>
+                      <dd class="mt-1 text-sm font-semibold text-slate-50">
+                        22/07/1993
+                      </dd>
+                    </div>
+                    <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/80">
+                      <dt class="text-[11px] font-medium uppercase tracking-[0.16em] text-slate-400">
+                        Học vấn
+                      </dt>
+                      <dd class="mt-1 text-sm font-semibold text-slate-50">
+                        Cử nhân Sư phạm Hóa – ĐH Cần Thơ (2015)
+                      </dd>
+                    </div>
+                    <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/80">
+                      <dt class="text-[11px] font-medium uppercase tracking-[0.16em] text-slate-400">
+                        Đơn vị công tác
+                      </dt>
+                      <dd class="mt-1 text-sm font-semibold text-slate-50">
+                        THCS Trà An, P. Thới An Đông, TP Cần Thơ
+                      </dd>
+                    </div>
+                    <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/80">
+                      <dt class="text-[11px] font-medium uppercase tracking-[0.16em] text-slate-400">
+                        Lĩnh vực quan tâm
+                      </dt>
+                      <dd class="mt-1 text-sm font-semibold text-slate-50">
+                        Dạy học phát triển năng lực, giáo dục STEM, hoạt động trải nghiệm
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-5 flex w-full flex-wrap items-center justify-between gap-3 border-t border-slate-700/70 pt-4 text-[11px] text-slate-300">
+                    <div class="inline-flex items-center gap-2 rounded-full bg-slate-900/90 px-3 py-1 ring-1 ring-cyan-300/60">
+                      <span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>
+                      <span class="font-medium uppercase tracking-[0.18em]">Trách nhiệm</span>
+                    </div>
+                    <p class="text-right text-[11px] md:text-xs">
+                      Luôn sẵn sàng hợp tác trong các hoạt động chuyên môn, thi đua và đổi mới dạy học.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="border-y border-slate-800/60 bg-slate-900/40 py-16 md:py-24">
+          <div class="mx-auto max-w-6xl px-4 md:px-6">
+            <div class="max-w-xl">
+              <p class="section-label text-xs font-semibold uppercase tracking-[0.26em] text-cyan-200">
+                Hành trình phát triển
+              </p>
+              <h2 class="section-title mt-2 text-2xl font-semibold text-slate-50 md:text-3xl">
+                Học vấn &amp; Sự nghiệp giảng dạy
+              </h2>
+              <p class="mt-5 text-sm text-slate-200 md:text-base">
+                Sự kết hợp giữa nền tảng sư phạm vững chắc và quá trình rèn luyện tại môi trường THCS giúp tôi không ngừng điều chỉnh, hoàn thiện phương pháp dạy học Hóa học phù hợp với học sinh THCS tại Cần Thơ.
+              </p>
+            </div>
+
+            <div class="mt-10 grid gap-12 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.4fr)] md:items-start">
+              <!-- Education timeline -->
+              <div>
+                <h3 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-300">
+                  Học vấn
+                </h3>
+                <div class="mt-5 space-y-8 border-l border-slate-700/70 pl-6">
+                  <article class="relative" data-animate>
+                    <div class="timeline-dot absolute -left-[9px] top-1.5 h-3 w-3 rounded-full bg-cyan-300"></div>
+                    <div class="inline-flex items-center gap-2 rounded-full bg-slate-900/90 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-cyan-100 ring-1 ring-cyan-300/60">
+                      2011 – 2015
+                      <span class="h-1 w-1 rounded-full bg-cyan-300"></span>
+                      Đại học Cần Thơ
+                    </div>
+                    <h4 class="mt-3 text-base font-semibold text-slate-50 md:text-lg">
+                      Cử nhân Sư phạm Hóa học
+                    </h4>
+                    <p class="mt-1 text-sm text-slate-200">
+                      Khoa Sư phạm, Trường Đại học Cần Thơ – tốt nghiệp năm 2015.
+                    </p>
+                    <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                      <li>• Được trang bị vững vàng về kiến thức Hóa học phổ thông và khoa học giáo dục.</li>
+                      <li>• Rèn luyện kỹ năng thiết kế bài giảng, tổ chức thí nghiệm và đánh giá năng lực học sinh.</li>
+                      <li>• Tích cực tham gia các hoạt động, câu lạc bộ học thuật và hỗ trợ thực tập sư phạm tại trường phổ thông.</li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
+
+              <!-- Career timeline -->
+              <div>
+                <h3 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-300">
+                  Sự nghiệp giảng dạy
+                </h3>
+                <div class="mt-5 space-y-8 border-l border-slate-700/70 pl-6">
+                  <article class="relative" data-animate>
+                    <div class="timeline-dot absolute -left-[9px] top-1.5 h-3 w-3 rounded-full bg-emerald-300"></div>
+                    <div class="inline-flex items-center gap-2 rounded-full bg-slate-900/90 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-emerald-100 ring-1 ring-emerald-300/60">
+                      2015 – Nay
+                      <span class="h-1 w-1 rounded-full bg-emerald-300"></span>
+                      THCS Trà An
+                    </div>
+                    <h4 class="mt-3 text-base font-semibold text-slate-50 md:text-lg">
+                      Giáo viên Hóa học THCS
+                    </h4>
+                    <p class="mt-1 text-sm text-slate-200">
+                      Trường THCS Trà An, Phường Thới An Đông, TP Cần Thơ.
+                    </p>
+                    <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                      <li>• Giảng dạy môn Hóa học khối 8–9 theo hướng phát triển năng lực, chú trọng hoạt động trải nghiệm và thực hành thí nghiệm an toàn.</li>
+                      <li>• Bồi dưỡng học sinh khá giỏi, hỗ trợ học sinh yếu – kém thông qua giờ phụ đạo và kèm cặp cá nhân.</li>
+                      <li>• Đảm nhiệm công tác chủ nhiệm lớp, xây dựng môi trường lớp học kỷ luật, thân thiện và tôn trọng sự khác biệt của học sinh.</li>
+                      <li>• Tham gia và đạt thành tích trong các hội thi giáo viên dạy giỏi, giáo viên chủ nhiệm giỏi các cấp.</li>
+                      <li>• Phối hợp với tổ chuyên môn trong việc xây dựng ngân hàng câu hỏi, chuyên đề bồi dưỡng và hoạt động trải nghiệm liên môn.</li>
+                    </ul>
+                  </article>
+
+                  <article class="relative" data-animate>
+                    <div class="timeline-dot absolute -left-[9px] top-1.5 h-3 w-3 rounded-full bg-sky-300"></div>
+                    <div class="inline-flex items-center gap-2 rounded-full bg-slate-900/90 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-sky-100 ring-1 ring-sky-300/60">
+                      Định hướng
+                      <span class="h-1 w-1 rounded-full bg-sky-300"></span>
+                      2025 trở đi
+                    </div>
+                    <h4 class="mt-3 text-base font-semibold text-slate-50 md:text-lg">
+                      Phát triển chuyên môn &amp; chia sẻ kinh nghiệm
+                    </h4>
+                    <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                      <li>• Tiếp tục tham gia các lớp bồi dưỡng, tập huấn về chương trình GDPT 2018 và giáo dục STEM.</li>
+                      <li>• Xây dựng bộ tài nguyên bài giảng Hóa học THCS trực quan, dễ áp dụng cho đồng nghiệp.</li>
+                      <li>• Tham gia chia sẻ kinh nghiệm trong các hội thảo, sinh hoạt chuyên môn cụm trường, cấp quận và cấp thành phố.</li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="bg-slate-950/40 py-16 md:py-24">
+          <div class="mx-auto max-w-6xl px-4 md:px-6">
+            <div class="max-w-2xl">
+              <p class="section-label text-xs font-semibold uppercase tracking-[0.26em] text-amber-200">
+                Thành tích chuyên môn
+              </p>
+              <h2 class="section-title mt-2 text-2xl font-semibold text-slate-50 md:text-3xl">
+                Ghi nhận trên hành trình dạy học Hóa học
+              </h2>
+              <p class="mt-5 text-sm text-slate-200 md:text-base">
+                Mỗi thành tích là một cột mốc nhỏ trên hành trình dài đồng hành cùng học sinh. Đó không chỉ là kết quả của nỗ lực cá nhân, mà còn là niềm tin yêu, sự hợp tác của tập thể nhà trường, đồng nghiệp và học sinh.
+              </p>
+            </div>
+
+            <div class="mt-10 grid gap-6 md:grid-cols-3">
+              <!-- Card 1 -->
+              <article class="relative overflow-hidden rounded-3xl border border-amber-300/30 bg-gradient-to-b from-slate-900/90 via-slate-950/90 to-slate-950/95 p-5 shadow-xl shadow-amber-400/25" data-animate>
+                <div class="pointer-events-none absolute -right-6 -top-6 h-20 w-20 rounded-full bg-amber-400/25 blur-2xl"></div>
+                <div class="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-100 ring-1 ring-amber-300/70">
+                  <span class="badge-soft--warm inline-flex h-5 w-5 items-center justify-center rounded-full text-[10px] text-slate-950">
+                    1
+                  </span>
+                  Cấp quận · 2019
+                </div>
+                <h3 class="text-base font-semibold text-slate-50 md:text-lg">
+                  Giải nhất Giáo viên chủ nhiệm giỏi cấp quận (2019)
+                </h3>
+                <p class="mt-2 text-sm text-slate-100">
+                  Ghi nhận nỗ lực xây dựng tập thể lớp đoàn kết, kỷ luật, học tốt và tích cực tham gia các hoạt động phong trào.
+                </p>
+                <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                  <li>• Quản lý lớp học hiệu quả, giảm thiểu tình trạng vi phạm nội quy.</li>
+                  <li>• Kết nối chặt chẽ giữa nhà trường – phụ huynh – học sinh trong giáo dục toàn diện.</li>
+                </ul>
+              </article>
+
+              <!-- Card 2 -->
+              <article class="relative overflow-hidden rounded-3xl border border-cyan-300/30 bg-gradient-to-b from-slate-900/90 via-slate-950/90 to-slate-950/95 p-5 shadow-xl shadow-cyan-400/25" data-animate>
+                <div class="pointer-events-none absolute -left-6 -top-6 h-20 w-20 rounded-full bg-cyan-300/25 blur-2xl"></div>
+                <div class="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-cyan-100 ring-1 ring-cyan-300/70">
+                  <span class="badge-soft inline-flex h-5 w-5 items-center justify-center rounded-full text-[10px] text-slate-950">
+                    3
+                  </span>
+                  Cấp quận · 2023
+                </div>
+                <h3 class="text-base font-semibold text-slate-50 md:text-lg">
+                  Giải ba Giáo viên dạy giỏi cấp quận (2023)
+                </h3>
+                <p class="mt-2 text-sm text-slate-100">
+                  Thể hiện năng lực xây dựng kế hoạch bài dạy Hóa học phát triển phẩm chất, năng lực học sinh, ứng dụng hiệu quả phương tiện trực quan và công nghệ.
+                </p>
+                <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                  <li>• Bài dạy được đánh giá cao ở tính logic, hệ thống và mở rộng thực tiễn.</li>
+                  <li>• Học sinh tham gia chủ động, hợp tác, thể hiện rõ sự tiến bộ trong quá trình học.</li>
+                </ul>
+              </article>
+
+              <!-- Card 3 -->
+              <article class="relative overflow-hidden rounded-3xl border border-emerald-300/35 bg-gradient-to-b from-slate-900/85 via-slate-950/95 to-slate-950 p-5 shadow-xl shadow-emerald-400/30" data-animate>
+                <div class="pointer-events-none absolute -right-10 top-4 h-24 w-24 rounded-full bg-emerald-300/25 blur-2xl"></div>
+                <div class="mb-3 inline-flex items-center gap-2 rounded-full bg-slate-900/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-100 ring-1 ring-emerald-300/75">
+                  <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-gradient-to-tr from-emerald-200 to-cyan-200 text-[10px] font-bold text-slate-950 shadow-md shadow-emerald-300/70">
+                    2
+                  </span>
+                  Cấp thành phố · 2025
+                </div>
+                <h3 class="text-base font-semibold text-slate-50 md:text-lg">
+                  Giải nhì Giáo viên dạy giỏi cấp thành phố (2025)
+                </h3>
+                <p class="mt-2 text-sm text-slate-100">
+                  Khẳng định sự trưởng thành về chuyên môn và phương pháp dạy học Hóa học, biết khai thác tối đa tính thực hành, trải nghiệm trong điều kiện cơ sở vật chất hiện có.
+                </p>
+                <ul class="mt-3 space-y-1.5 text-sm text-slate-200">
+                  <li>• Xây dựng chuỗi hoạt động học tập gắn với đời sống, giúp học sinh hiểu Hóa học trong bối cảnh thực tế.</li>
+                  <li>• Vận dụng linh hoạt các kỹ thuật dạy học tích cực, khuyến khích học sinh tự học và phản biện.</li>
+                  <li>• Đóng góp sáng kiến trong tổ chức sinh hoạt chuyên môn và chia sẻ kinh nghiệm cho đồng nghiệp.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact / Footer -->
+        <footer id="contact" class="border-t border-slate-800/70 bg-slate-950/95 py-14 md:py-18">
+          <div class="mx-auto max-w-6xl px-4 md:px-6">
+            <div class="grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1.1fr)] md:items-start">
+              <!-- Contact info -->
+              <div>
+                <p class="section-label text-xs font-semibold uppercase tracking-[0.26em] text-cyan-200">
+                  Thông tin liên hệ
+                </p>
+                <h2 class="mt-2 text-xl font-semibold text-slate-50 md:text-2xl">
+                  Kết nối để cùng lan tỏa niềm yêu thích Hóa học
+                </h2>
+                <p class="mt-4 text-sm text-slate-200 md:text-base">
+                  Tôi luôn sẵn lòng hợp tác trong các hoạt động chuyên môn, hội giảng, chia sẻ kinh nghiệm, các chương trình trải nghiệm Hóa học và định hướng học tập cho học sinh.
+                </p>
+
+                <dl class="mt-6 space-y-3 text-sm text-slate-100">
+                  <div class="flex gap-3">
+                    <dt class="w-24 shrink-0 text-slate-400">Họ và tên</dt>
+                    <dd class="font-medium text-slate-50">Hoàng Thị Mỹ Hạnh</dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-24 shrink-0 text-slate-400">Chức vụ</dt>
+                    <dd>Giáo viên Hóa học THCS</dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-24 shrink-0 text-slate-400">Đơn vị</dt>
+                    <dd>Trường THCS Trà An, Phường Thới An Đông, TP Cần Thơ</dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-24 shrink-0 text-slate-400">Email</dt>
+                    <dd>
+                      <a href="mailto:hoangthimyhanh.chemistry@gmail.com" class="font-medium text-cyan-200 hover:text-cyan-100">
+                        hoangthimyhanh.chemistry@gmail.com
+                      </a>
+                    </dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-24 shrink-0 text-slate-400">Điện thoại</dt>
+                    <dd class="font-medium">(+84) 9xx xxx xxx</dd>
+                  </div>
+                </dl>
+
+                <div class="mt-6 grid gap-3 text-xs text-slate-200 sm:grid-cols-3">
+                  <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/90">
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                      Môn phụ trách
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-slate-50">Hóa học 8–9</p>
+                  </div>
+                  <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/90">
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                      Hợp tác
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-slate-50">Hội giảng, tập huấn, CLB Hóa học</p>
+                  </div>
+                  <div class="rounded-2xl bg-slate-900/80 p-3 ring-1 ring-slate-700/90">
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                      Đối tượng
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-slate-50">Học sinh THCS, đồng nghiệp, phụ huynh</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Simple contact form -->
+              <div class="card-glass rounded-3xl p-6 md:p-7">
+                <h3 class="text-base font-semibold text-slate-50 md:text-lg">
+                  Gửi lời nhắn đến cô Hạnh
+                </h3>
+                <p class="mt-2 text-sm text-slate-200">
+                  Vui lòng để lại thông tin, tôi sẽ phản hồi trong thời gian sớm nhất có thể.
+                </p>
+
+                <form id="contact-form" class="mt-5 space-y-4 text-sm">
+                  <div>
+                    <label for="name" class="block text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
+                      Họ và tên
+                    </label>
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      required
+                      class="mt-1 block w-full rounded-xl border border-slate-700/80 bg-slate-900/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition focus:border-cyan-300 focus:ring-1 focus:ring-cyan-300/80"
+                      placeholder="Họ và tên của bạn"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
+                      Email
+                    </label>
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      class="mt-1 block w-full rounded-xl border border-slate-700/80 bg-slate-900/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition focus:border-cyan-300 focus:ring-1 focus:ring-cyan-300/80"
+                      placeholder="Email liên hệ"
+                    />
+                  </div>
+                  <div>
+                    <label for="message" class="block text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
+                      Nội dung trao đổi
+                    </label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="4"
+                      required
+                      class="mt-1 block w-full resize-none rounded-xl border border-slate-700/80 bg-slate-900/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition focus:border-cyan-300 focus:ring-1 focus:ring-cyan-300/80"
+                      placeholder="Ví dụ: Mời dự giờ, hợp tác hội giảng, tư vấn định hướng học tập cho học sinh..."
+                    ></textarea>
+                  </div>
+                  <button
+                    type="submit"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-300 via-sky-400 to-emerald-300 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-400/60 transition hover:brightness-110"
+                  >
+                    Gửi lời nhắn
+                  </button>
+                  <p id="form-status" class="mt-1 text-xs text-slate-400"></p>
+                </form>
+              </div>
+            </div>
+
+            <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-800/80 pt-4 text-[11px] text-slate-400 md:flex-row md:text-xs">
+              <p>
+                © <span id="year"></span> · Thiết kế nhận diện cá nhân cho giáo viên Hóa học
+                <span class="text-slate-100">Hoàng Thị Mỹ Hạnh</span>.
+              </p>
+              <p>
+                Chủ đề: <span class="text-cyan-200">Hóa học &amp; Sự sáng tạo</span> · Giao diện tối ưu cho trình chiếu và gửi kèm hồ sơ.
+              </p>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      // Smooth scrolling for internal links
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          const targetId = this.getAttribute('href');
+
+          if (!targetId || targetId === '#') return;
+
+          const target = document.querySelector(targetId);
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // Intersection Observer for fade-in animation
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('fade-in-up');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.2,
+        }
+      );
+
+      document.querySelectorAll('[data-animate]').forEach((el) => observer.observe(el));
+
+      // Contact form simulated submit
+      const form = document.getElementById('contact-form');
+      const statusEl = document.getElementById('form-status');
+
+      if (form && statusEl) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          statusEl.textContent = 'Cảm ơn bạn đã liên hệ. Chức năng gửi trực tuyến đang được hoàn thiện – vui lòng gửi thêm qua email nếu cần gấp.';
+        });
+      }
+
+      // Dynamic year in footer
+      const yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
